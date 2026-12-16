@@ -8,9 +8,6 @@ on:
   pull_request:
     paths:
     - .github/workflows/bleeding-edge.yaml
-  schedule:
-    # run this every Wednesday at 3 am UTC
-  - cron: 0 3 * * 3
   workflow_dispatch:
 
 permissions: {}
